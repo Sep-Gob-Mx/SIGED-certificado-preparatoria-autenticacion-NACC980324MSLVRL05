@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-NACC980324MSLVRL05
+NACC980324MSLVRL05
